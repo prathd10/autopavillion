@@ -1903,8 +1903,8 @@ For insurance, ask the seller for the current and previous policies. The no clai
       name: "Auto Pavilion Editorial Desk",
       role: "Luxury Automotive Advisory"
     },
-    coverImage: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=1600&auto=format&fit=crop",
-    image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=1600&auto=format&fit=crop",
+    coverImage: "https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=1600&auto=format&fit=crop",
     featured: false,
     tags: ["7 Seater Luxury SUV", "Used Fortuner", "Used Volvo XC90", "Used Audi Q7", "Used Mercedes GLS"],
     seo: {
@@ -1951,9 +1951,9 @@ The Skoda Kodiaq offers a more car-like drive, a comfortable ride and plenty of 
       },
       {
         type: "image",
-        url: "https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=1600&auto=format&fit=crop",
-        alt: "Black Range Rover Sport parked in front of a garage",
-        caption: "Larger luxury SUVs offer the most usable third rows for adults."
+        url: "https://images.unsplash.com/photo-1749952649186-641d2357f467?q=80&w=1600&auto=format&fit=crop",
+        alt: "Close-up of the chrome grille and badge on a Volvo SUV",
+        caption: "Volvo's SUVs are known for safety and a calm, comfortable ride."
       },
       {
         type: "paragraph",
@@ -2474,6 +2474,446 @@ The whole process often takes a few weeks, depending on the RTO and whether all 
       {
         q: "How long does an RC transfer take?",
         a: "It often takes a few weeks, depending on the RTO and whether all the paperwork is complete."
+      }
+    ]
+  },
+  {
+    id: "buying-used-volvo-mumbai-guide",
+    slug: "buying-used-volvo-mumbai-guide",
+    title: "Buying a Used Volvo in Mumbai: XC40, XC60, XC90, S60 or S90?",
+    subtitle: "How to Pick the Right Pre-Owned Volvo, What Badges Like T4, D4 and B5 Mean, and the Checks That Matter Before You Buy",
+    excerpt: "Thinking of a pre-owned Volvo? Here is how to choose between the XC40, XC60, XC90, S60 and S90, what badges like T4, D4 and B5 mean, and what to check before you buy.",
+    category: "Brand Guide",
+    readTime: "7 min read",
+    publishedAt: "November 30, 2026",
+    updatedAt: "November 30, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1557323137-bd6bd20fe022?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1557323137-bd6bd20fe022?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Used Volvo Mumbai", "Pre-Owned Volvo", "Volvo XC40 Used", "Volvo XC60 Used", "Volvo Buying Guide"],
+    seo: {
+      metaTitle: "Buying a Used Volvo in Mumbai: Models & What to Check (2026)",
+      metaDescription: "How to choose a pre-owned Volvo in Mumbai: XC40, XC60, XC90, S60 or S90, what T4, D4 and B5 badges mean, and what to check before you buy.",
+      keywords: "used volvo mumbai, pre owned volvo mumbai, second hand volvo mumbai, used volvo xc40, used volvo xc60, used volvo xc90, used volvo s90, used volvo s60, volvo buying guide india",
+      canonical: "https://www.autopavilion.in/insights/buying-used-volvo-mumbai-guide"
+    },
+    keyTakeaways: [
+      "Volvo is known for safety, calm comfort and elegant Scandinavian cabins, which makes a pre-owned Volvo a strong family choice.",
+      "On a Volvo, T means petrol, D means diesel and B means a petrol mild hybrid. A T8 is a plug-in hybrid.",
+      "Volvo stopped selling diesels in India in 2022, so a diesel Volvo will be an older car, and newer models are petrol mild hybrids.",
+      "Check the service history, the driver-assistance sensors and, on mild hybrids, any hybrid system warnings."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. Why a Pre-Owned Volvo Makes Sense",
+        content: `Volvo has built its name on safety, and its cars are also among the most comfortable and relaxing to drive in their class. The cabins are calm, simple and beautifully made.
+
+Like most luxury cars, a Volvo loses a large share of its value in its first few years. That makes a well-kept pre-owned Volvo very good value, especially for families who want a safe, comfortable car without paying new-car prices.`
+      },
+      {
+        type: "table",
+        heading: "Which Volvo Suits You?",
+        columns: ["Model", "Body Type", "Best For"],
+        rows: [
+          ["V40 Cross Country", "Raised hatchback", "Compact city driving with a higher ride"],
+          ["XC40", "Compact SUV", "Easy city driving and parking with a stylish, modern cabin"],
+          ["S60", "Sedan", "A comfortable, safe daily sedan"],
+          ["XC60", "Mid-size SUV", "The best all-rounder for families, in the city and on the highway"],
+          ["S90", "Executive sedan", "Rear-seat comfort and long, relaxed drives"],
+          ["XC90", "Large 7-seat SUV", "Families who need three rows and top-class comfort"]
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "2. How to Read Volvo Badges",
+        content: `Volvo badges tell you the type of engine:
+
+1. T means a turbo petrol engine, as in the XC40 T4 or S60 T4.
+2. D means a diesel engine, as in the S90 D4 or XC90 D5.
+3. B means a petrol engine with mild-hybrid assistance, as in the XC60 B5 or XC90 B6.
+4. T8 is a plug-in hybrid, which was sold on the XC90.
+5. A higher number usually means more power.
+
+Trim names such as Momentum, Inscription and R-Design describe the equipment and styling. Inscription leans towards luxury, while R-Design is sportier.
+
+Volvo's line-up in India has changed a lot. The brand moved to petrol and electric cars only from 2022, the V40 was discontinued in 2019, and the S60 and S90 sedans were later dropped too. So when you compare cars, check the exact year and engine.`
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1547559418-8d7437f53b5b?q=80&w=1600&auto=format&fit=crop",
+        alt: "White Volvo XC40 parked in front of a concrete wall",
+        caption: "The XC40 is one of the most popular pre-owned Volvos for city driving."
+      },
+      {
+        type: "paragraph",
+        heading: "3. What to Check on a Used Volvo",
+        content: `Volvos are well built and dependable when they are looked after. These are the checks that matter most:`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "Complete Service History",
+            desc: "Check that services were done on time, ideally at an authorised Volvo workshop, and that none is overdue."
+          },
+          {
+            title: "Diagnostic Scan",
+            desc: "A scan with Volvo-compatible equipment shows stored fault codes that do not always appear as dashboard warnings."
+          },
+          {
+            title: "Safety and Driver-Assistance Systems",
+            desc: "Check that there are no warnings for the camera, radar or sensors. If the windscreen has been replaced, ask whether the front camera was recalibrated."
+          },
+          {
+            title: "Mild-Hybrid System",
+            desc: "On B4, B5 and B6 models, check for any hybrid or battery warnings and ask whether the mild-hybrid system has had any repairs."
+          },
+          {
+            title: "Diesel Particulate Filter",
+            desc: "On older D4 and D5 diesels, check for particulate filter warnings and ask how the car was mostly driven."
+          },
+          {
+            title: "Air Suspension",
+            desc: "On cars fitted with it, such as many XC90s, check that the car sits level after standing and rises and lowers properly."
+          },
+          {
+            title: "Touchscreen and Electronics",
+            desc: "Test the large portrait touchscreen, cameras, parking sensors, seats, sunroof and every switch."
+          },
+          {
+            title: "Flood History",
+            desc: "Essential in Mumbai. Look for damp carpets, a musty smell, rust under the seats and corrosion on low-lying wiring."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "4. Which Volvo for Mumbai?",
+        content: `For mostly city driving, the XC40 is the easiest to live with. It is compact, comfortable and easy to park, and the T4 petrol is smooth in traffic.
+
+The XC60 is the best all-rounder, with more space for a family and real comfort on long drives to Pune, Lonavala or Nashik. If you need seven seats, the XC90 has one of the more usable third rows among luxury SUVs.
+
+If you prefer a sedan, the S90 offers excellent rear-seat comfort for chauffeur-driven owners, and the S60 suits owners who drive themselves.`
+      },
+      {
+        type: "callout",
+        title: "See Our Pre-Owned Volvos",
+        text: "Every Volvo at Auto Pavilion is inspected to our 251-point standard, and we share the findings and service history before you buy. Browse our Inventory page or call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
+      }
+    ],
+    faqs: [
+      {
+        q: "Is a used Volvo a good buy in India?",
+        a: "Yes, if it has a complete service history and a clean inspection. A pre-owned Volvo gives you the brand's safety, comfort and cabin quality at a much lower price than a new one."
+      },
+      {
+        q: "What do T4, D4 and B5 mean on a Volvo?",
+        a: "T means turbo petrol, D means diesel and B means petrol with mild-hybrid assistance. A higher number usually means more power."
+      },
+      {
+        q: "Does Volvo still sell diesel cars in India?",
+        a: "No. Volvo moved to a petrol and electric line-up in India from 2022, so a diesel Volvo will be an older pre-owned car."
+      },
+      {
+        q: "Which used Volvo is best for Mumbai?",
+        a: "The XC40 is the easiest for city driving, the XC60 is the best all-rounder for families, and the XC90 suits families who need seven seats."
+      },
+      {
+        q: "Are used Volvos expensive to maintain?",
+        a: "Servicing and parts cost more than for mass-market cars, but a Volvo serviced on schedule is dependable. Budget for tyres, brakes and regular servicing."
+      }
+    ]
+  },
+  {
+    id: "buying-used-skoda-superb-guide",
+    slug: "buying-used-skoda-superb-guide",
+    title: "Buying a Used Skoda Superb: Which Year, Engine and Trim to Choose",
+    subtitle: "Why the Superb Is One of the Smartest Pre-Owned Executive Sedans in India, How Its Engines Changed Over the Years, and What to Check Before You Buy",
+    excerpt: "The Skoda Superb offers limousine-like rear space for far less than a German luxury sedan. Here is how to pick the right year, engine and trim, and what to check on a pre-owned Superb.",
+    category: "Model Guide",
+    readTime: "7 min read",
+    publishedAt: "November 30, 2026",
+    updatedAt: "November 30, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1560282013-9f0f8ae50635?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1560282013-9f0f8ae50635?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Used Skoda Superb", "Skoda Superb L&K", "Pre-Owned Executive Sedan", "Skoda Superb Mumbai", "Model Guide"],
+    seo: {
+      metaTitle: "Buying a Used Skoda Superb: Year, Engine & What to Check",
+      metaDescription: "Should you buy a used Skoda Superb? How its engines changed over the years, Style vs L&K vs Sportline, and what to check before you buy.",
+      keywords: "used skoda superb, used skoda superb mumbai, second hand skoda superb, skoda superb l&k used, skoda superb diesel used, skoda superb 2.0 tsi, skoda superb buying guide, pre owned executive sedan india",
+      canonical: "https://www.autopavilion.in/insights/buying-used-skoda-superb-guide"
+    },
+    keyTakeaways: [
+      "The Superb offers rear legroom and comfort that rival much more expensive luxury sedans, which makes it excellent value pre-owned.",
+      "Diesel Superbs were sold until 2020. From the 2020 update, the Superb in India came only with a 2.0 TSI petrol engine.",
+      "Sales paused in April 2023, and the Superb returned in 2024 as a limited-number imported L&K model.",
+      "Test the DSG automatic gearbox carefully and ask for a complete service record."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. Why the Superb Is Such a Smart Buy",
+        content: `The Skoda Superb has long been a favourite with executives and chauffeur-driven owners in India. Its rear seat offers the kind of legroom usually found in much more expensive luxury sedans, and its boot is huge.
+
+It also shares much of its engineering with Volkswagen Group cars, and running costs are often lower than for a German luxury brand. Pre-owned, a well-kept Superb is one of the best-value executive sedans you can buy.`
+      },
+      {
+        type: "table",
+        heading: "The Superb in India at a Glance",
+        columns: ["Period", "Engines", "What to Know"],
+        rows: [
+          ["Second generation (until 2015)", "Petrol and diesel", "Older cars; check condition and service history especially carefully"],
+          ["Third generation (2016 to 2020)", "1.8 TSI petrol and 2.0 TDI diesel", "The last Superbs sold with a diesel engine in India"],
+          ["Third generation update (2020 to 2023)", "2.0 TSI petrol only", "Offered in Style, L&K and Sportline trims"],
+          ["Imported L&K (2024 onwards)", "2.0 TSI petrol", "Sold in limited numbers as a fully imported model, in L&K trim only"]
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "2. Which Engine and Trim?",
+        content: `If you drive long distances on the highway, a 2.0 TDI diesel from 2016 to 2020 offers strong pulling power and good fuel economy. Remember that these are now older cars, so condition and service history matter more than ever.
+
+If you drive mostly in the city, the 2.0 TSI petrol from 2020 onwards is smooth, quiet and more powerful than the older 1.8 TSI.
+
+Trim makes a big difference too:
+
+1. Style: well equipped, and a good-value choice.
+2. L&K (Laurin & Klement): the top luxury trim, with more comfort and technology features.
+3. Sportline: sportier styling and a more dynamic feel.`
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1744980863966-72d971bbe73c?q=80&w=1600&auto=format&fit=crop",
+        alt: "Driver's view of a Skoda steering wheel and digital instrument cluster",
+        caption: "Test every screen, switch and comfort feature, especially on the well-equipped L&K trim."
+      },
+      {
+        type: "paragraph",
+        heading: "3. What to Check on a Used Superb",
+        content: `A Superb that has been serviced on time is comfortable and dependable for many years. These are the checks that matter most:`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "DSG Gearbox",
+            desc: "Drive the car slowly in traffic as well as at speed. Watch for jerks, shudder or hesitation when pulling away, and ask whether the gearbox has been serviced on schedule."
+          },
+          {
+            title: "Complete Service History",
+            desc: "Check that services were done on time, ideally at an authorised Skoda workshop, and that none is overdue."
+          },
+          {
+            title: "Diagnostic Scan",
+            desc: "A scan shows stored fault codes that do not always appear as dashboard warnings."
+          },
+          {
+            title: "Rear Seat and Chauffeur Use",
+            desc: "Many Superbs are chauffeur driven. Check the rear seats, rear AC and rear comfort features, and expect more wear on a car used heavily in traffic."
+          },
+          {
+            title: "Diesel Particulate Filter",
+            desc: "On 2.0 TDI models, check for particulate filter warnings and ask how the car was mostly driven."
+          },
+          {
+            title: "Suspension and Tyres",
+            desc: "Listen for knocks over speed breakers and check the tyres for even wear."
+          },
+          {
+            title: "Sunroof and Flood History",
+            desc: "Check that the sunroof drains are clear and look for damp carpets, a musty smell or rust under the seats."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "4. Superb or a German Luxury Sedan?",
+        content: `For the price of a pre-owned Superb, you could look at an older or smaller German luxury sedan. The Superb usually wins on rear space, equipment for the money and running costs. A Mercedes-Benz, BMW or Audi offers a premium badge and, on some models, a more upmarket feel.
+
+If rear-seat comfort and value matter most, the Superb is very hard to beat.`
+      },
+      {
+        type: "callout",
+        title: "Looking for a Superb?",
+        text: "Every car at Auto Pavilion is inspected to our 251-point standard, and we share the findings and service history before you buy. Browse our Inventory page for the Skoda Superbs currently in stock, or call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
+      }
+    ],
+    faqs: [
+      {
+        q: "Is a used Skoda Superb a good buy?",
+        a: "Yes. A well-kept Superb offers excellent rear space, comfort and equipment for the money, and running costs are often lower than for a German luxury sedan."
+      },
+      {
+        q: "Is the Skoda Superb available in diesel?",
+        a: "Diesel Superbs were sold in India until 2020. Since then, the Superb has been sold in India with a 2.0 TSI petrol engine, so a diesel Superb will be an older car."
+      },
+      {
+        q: "What does L&K mean on a Skoda Superb?",
+        a: "L&K stands for Laurin & Klement, the founders of Skoda. It is the top luxury trim of the Superb."
+      },
+      {
+        q: "Was the Skoda Superb discontinued in India?",
+        a: "Sales paused in April 2023. Skoda reintroduced the Superb in 2024 as a fully imported L&K model sold in limited numbers."
+      },
+      {
+        q: "What should I check on a used Skoda Superb?",
+        a: "Check the DSG gearbox, the service history, a diagnostic scan, the rear seats and AC, the suspension and tyres, and signs of flood damage."
+      }
+    ]
+  },
+  {
+    id: "used-luxury-car-test-drive-checklist",
+    slug: "used-luxury-car-test-drive-checklist",
+    title: "How to Test Drive a Used Luxury Car: The Complete Checklist",
+    subtitle: "What to Check Before You Start, During the Drive and After You Stop, So You Can Spot Problems Before You Buy",
+    excerpt: "A proper test drive reveals more about a pre-owned luxury car than any photo or listing. Here is what to check before, during and after the drive, step by step.",
+    category: "Buyer Guide",
+    readTime: "6 min read",
+    publishedAt: "November 30, 2026",
+    updatedAt: "November 30, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Used Car Test Drive", "Test Drive Checklist", "Used Luxury Car Buying Guide", "Pre-Owned Car Inspection", "Auto Pavilion"],
+    seo: {
+      metaTitle: "How to Test Drive a Used Luxury Car: Complete Checklist",
+      metaDescription: "What to check when you test drive a used luxury car: cold start, gearbox, brakes, steering, suspension, electronics and the checks after you stop.",
+      keywords: "used car test drive checklist, how to test drive a used car, test drive tips india, used luxury car test drive, what to check on a test drive, second hand car test drive mumbai",
+      canonical: "https://www.autopavilion.in/insights/used-luxury-car-test-drive-checklist"
+    },
+    keyTakeaways: [
+      "Ask for the car to be started from cold, because some problems only show before the engine warms up.",
+      "Drive for at least 20 to 30 minutes on a mix of roads, including traffic, speed breakers and a faster stretch.",
+      "Test every electrical feature, because repairs to luxury car electronics can be expensive.",
+      "A test drive does not replace a full inspection and diagnostic scan; use both before you buy."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. Why the Test Drive Matters",
+        content: `Photos and listings show how a car looks. A test drive shows how it actually behaves. On a luxury car, where gearboxes, suspension and electronics are complex and costly to repair, a careful drive can reveal problems that would otherwise cost you a great deal later.
+
+Plan for at least 20 to 30 minutes, and try to include city traffic, a few speed breakers, a rough patch of road and a faster stretch such as a flyover or the Western Express Highway.`
+      },
+      {
+        type: "paragraph",
+        heading: "2. Before You Start the Engine",
+        content: `Your test drive begins before the engine is running:
+
+1. Ask for a cold start. Request that the car is not driven before you arrive, and feel the bonnet. Some engine and starting problems only appear when the engine is cold.
+2. Watch the dashboard. With the ignition on, the warning lights should come on, then go out once the engine starts. A warning light that stays on, or never comes on at all, needs explaining.
+3. Look and listen at start-up. Watch for smoke from the exhaust and listen for rattles or knocking in the first few seconds.
+4. Set yourself up properly. Adjust the seat, mirrors and steering so you are comfortable, and switch the radio off so you can hear the car.`
+      },
+      {
+        type: "table",
+        heading: "What to Test During the Drive",
+        columns: ["What to Test", "How to Test It", "Warning Signs"],
+        rows: [
+          ["Gearbox", "Pull away gently, crawl in traffic, then accelerate firmly", "Jerks, shudder, slipping or delayed shifts"],
+          ["Engine", "Accelerate through the rev range", "Hesitation, misfires, unusual noises or warning lights"],
+          ["Brakes", "Brake gently, then firmly on a clear, safe stretch", "Pulling to one side, vibration or grinding"],
+          ["Steering", "Drive straight and turn at low speed", "Pulling, vibration or knocking on full lock"],
+          ["Suspension", "Drive over speed breakers and rough road", "Knocks, clunks or a floating, bouncy ride"],
+          ["Noise", "Drive at a steady speed with the windows up", "Humming, droning or excessive wind noise"]
+        ]
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1771340012378-3c86cb649193?q=80&w=1600&auto=format&fit=crop",
+        alt: "Technician scanning a luxury car with a diagnostic tool in the engine bay",
+        caption: "Follow the test drive with a diagnostic scan to catch faults that a drive alone cannot reveal."
+      },
+      {
+        type: "paragraph",
+        heading: "3. Test Every Feature",
+        content: `Luxury cars are full of electronics, and repairs to them can be expensive. Use the test drive to check them all:`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "Air-Conditioning",
+            desc: "Check that it cools quickly, including the rear vents and rear AC controls if fitted. This matters in Mumbai's heat."
+          },
+          {
+            title: "Screens and Infotainment",
+            desc: "Test the touchscreen, navigation, Bluetooth, phone mirroring and the speakers."
+          },
+          {
+            title: "Cameras and Parking Sensors",
+            desc: "Reverse into a space and check every camera view and sensor."
+          },
+          {
+            title: "Seats",
+            desc: "Test the electric adjustment, memory, heating or ventilation and massage, if fitted."
+          },
+          {
+            title: "Windows, Mirrors and Sunroof",
+            desc: "Operate every window, mirror and the sunroof or panoramic roof fully."
+          },
+          {
+            title: "Driver-Assistance Features",
+            desc: "Where it is safe, check that cruise control and other assistance features work without warnings."
+          },
+          {
+            title: "Lights",
+            desc: "Check the headlights, indicators, brake lights and interior lighting."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "4. After You Stop",
+        content: `The checks after the drive are just as important:
+
+1. Leave the engine running and look underneath for drips or leaks.
+2. Open the bonnet and look and listen for anything unusual once the engine is hot.
+3. Check the dashboard for any new warning lights.
+4. Ask the seller about anything you noticed, however small.
+
+Finally, remember that a test drive does not replace a full inspection. Ask for a diagnostic scan, the service history and an inspection report before you make a decision.`
+      },
+      {
+        type: "callout",
+        title: "Book a Test Drive",
+        text: "At Auto Pavilion, every car is inspected to our 251-point standard, and we share the findings with you before your test drive. Call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
+      }
+    ],
+    faqs: [
+      {
+        q: "How long should a used car test drive be?",
+        a: "Aim for at least 20 to 30 minutes, on a mix of city traffic, speed breakers, rough road and a faster stretch."
+      },
+      {
+        q: "What should I check on a used car test drive?",
+        a: "Check the cold start, warning lights, gearbox, engine, brakes, steering, suspension, noise and every electrical feature, then look for leaks and new warning lights after you stop."
+      },
+      {
+        q: "Why should I ask for a cold start?",
+        a: "Some engine and starting problems only appear when the engine is cold, and can be hidden if the car has already been driven."
+      },
+      {
+        q: "Is a test drive enough before buying a used car?",
+        a: "No. Use the test drive together with a full inspection, a diagnostic scan and a check of the service history."
+      },
+      {
+        q: "Can I test drive a car at Auto Pavilion?",
+        a: "Yes. Call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
       }
     ]
   }
