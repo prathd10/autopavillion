@@ -2916,6 +2916,427 @@ Finally, remember that a test drive does not replace a full inspection. Ask for 
         a: "Yes. Call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
       }
     ]
+  },
+  {
+    id: "buying-used-toyota-camry-hybrid-guide",
+    slug: "buying-used-toyota-camry-hybrid-guide",
+    title: "Buying a Used Toyota Camry Hybrid: Battery Warranty, Generations and What to Check",
+    subtitle: "Why the Camry Hybrid Is One of the Most Sensible Pre-Owned Luxury Sedans for Mumbai Traffic, and How to Check the Hybrid System Before You Buy",
+    excerpt: "Quiet, comfortable and very efficient in traffic, the Camry Hybrid is a favourite in Mumbai. Here is how to choose the right one, how the hybrid battery warranty works, and what to check before you buy.",
+    category: "Model Guide",
+    readTime: "7 min read",
+    publishedAt: "December 07, 2026",
+    updatedAt: "December 07, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Used Camry Hybrid", "Toyota Camry Hybrid Mumbai", "Hybrid Battery Warranty", "Pre-Owned Hybrid Car", "Model Guide"],
+    seo: {
+      metaTitle: "Buying a Used Toyota Camry Hybrid: Warranty & What to Check",
+      metaDescription: "Should you buy a used Toyota Camry Hybrid? How the hybrid battery warranty works, which generation to choose, and what to check before you buy.",
+      keywords: "used camry hybrid, used toyota camry hybrid mumbai, second hand camry hybrid, camry hybrid battery warranty, camry hybrid battery life, pre owned hybrid car mumbai, toyota camry hybrid buying guide",
+      canonical: "https://www.autopavilion.in/insights/buying-used-toyota-camry-hybrid-guide"
+    },
+    keyTakeaways: [
+      "The Camry Hybrid is at its best in stop-and-go traffic, which makes it an excellent fit for Mumbai.",
+      "In July 2021, Toyota extended its hybrid battery warranty in India from 3 years or 1,00,000 km to 8 years or 1,60,000 km.",
+      "The warranty runs from the car's original purchase date, so check how much is left and confirm it transfers to you.",
+      "Ask for a hybrid system health check at a Toyota workshop before you buy."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. Why the Camry Hybrid Suits Mumbai",
+        content: `Most luxury cars are least efficient in heavy city traffic. A hybrid is the opposite. In stop-and-go driving, the Camry can move on electric power at low speeds and recover energy every time it slows down, which makes it quiet, smooth and economical exactly where Mumbai drivers spend most of their time.
+
+Add a spacious, comfortable rear seat and Toyota's reputation for reliability, and it is easy to see why the Camry Hybrid is popular with business owners and chauffeur-driven families. It is also one of the simplest luxury cars to own: there is no clutch, no diesel particulate filter and no AdBlue to worry about.`
+      },
+      {
+        type: "table",
+        heading: "The Camry Hybrid in India at a Glance",
+        columns: ["Version", "What to Know"],
+        rows: [
+          ["Earlier generation (from 2013)", "Older cars now, so service history and hybrid system health matter most"],
+          ["Current-shape generation", "A sharper design, more space and a more modern cabin"],
+          ["Facelift (January 2022)", "Styling updates and an upgraded infotainment system; the hybrid powertrain was unchanged"],
+          ["Latest generation", "A newer model has since been launched, so recent cars may be the new design"]
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "2. How the Hybrid Battery Warranty Works",
+        content: `The hybrid battery is the part buyers worry about most, so it is worth understanding the warranty.
+
+1. In July 2021, Toyota extended its hybrid battery warranty in India from 3 years or 1,00,000 km to 8 years or 1,60,000 km, whichever comes first.
+2. The warranty runs from the date the car was first sold, not from when you buy it.
+3. Check the original purchase date and the odometer to see how much cover is left, and confirm with a Toyota dealer that it transfers to you as the new owner.
+
+Toyota hybrid batteries have a strong reputation for long life, especially when the car is serviced on schedule. Even so, a car with warranty cover remaining gives extra peace of mind.`
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1581862142388-23e1c52ca091?q=80&w=1600&auto=format&fit=crop",
+        alt: "Close-up of the Toyota badge on a black steering wheel",
+        caption: "A Camry Hybrid serviced on schedule at a Toyota workshop is one of the easiest luxury cars to own."
+      },
+      {
+        type: "paragraph",
+        heading: "3. What to Check on a Used Camry Hybrid",
+        content: `A well-kept Camry Hybrid is very dependable. These are the checks that matter most:`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "Hybrid System Health Check",
+            desc: "Ask a Toyota workshop to check the hybrid battery and system. It shows the condition of the battery far more reliably than a test drive alone."
+          },
+          {
+            title: "Warranty Status",
+            desc: "Confirm the original purchase date, how much hybrid battery warranty remains and whether it transfers to you."
+          },
+          {
+            title: "Complete Service History",
+            desc: "Check that services were done on time, ideally at an authorised Toyota workshop."
+          },
+          {
+            title: "Battery Cooling Vent",
+            desc: "The hybrid battery is cooled through a vent in the cabin. Check that it is not blocked or clogged with dust, which matters for battery health."
+          },
+          {
+            title: "Smooth Drive and Electric Mode",
+            desc: "On the test drive, the switch between electric and petrol power should be smooth and almost unnoticeable, with no warning messages."
+          },
+          {
+            title: "Rear Seat Comfort Features",
+            desc: "Many Camrys are chauffeur driven. Test the rear seat adjustment, rear controls, sunshades and rear AC."
+          },
+          {
+            title: "Flood History",
+            desc: "Essential in Mumbai, and especially important on a hybrid with high-voltage electrics. Look for damp carpets, a musty smell and rust under the seats."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "4. Camry Hybrid or a German Luxury Sedan?",
+        content: `For similar money, you could buy a pre-owned BMW 3 Series, Mercedes-Benz C-Class or Audi A4. Those cars offer a premium badge and a sportier drive.
+
+The Camry Hybrid wins on rear-seat space, city fuel economy, simplicity of ownership and Toyota's reliability. If you spend most of your time in traffic, or you are driven rather than driving, it is one of the most sensible choices you can make.`
+      },
+      {
+        type: "callout",
+        title: "Looking for a Camry Hybrid?",
+        text: "Every car at Auto Pavilion is inspected to our 251-point standard, and we share the findings and service history before you buy. Browse our Inventory page for the Camry Hybrids currently in stock, or call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
+      }
+    ],
+    faqs: [
+      {
+        q: "Is a used Toyota Camry Hybrid a good buy?",
+        a: "Yes. It is comfortable, very efficient in city traffic and has a strong reputation for reliability. Check the service history and hybrid system health before you buy."
+      },
+      {
+        q: "What is the hybrid battery warranty on a Toyota Camry Hybrid in India?",
+        a: "Since July 2021, Toyota has offered 8 years or 1,60,000 km, whichever comes first. Before that, it was 3 years or 1,00,000 km. The warranty runs from the car's original purchase date."
+      },
+      {
+        q: "Does the hybrid battery warranty transfer to a second owner?",
+        a: "Confirm this with a Toyota dealer for the specific car, along with how much of the warranty period remains."
+      },
+      {
+        q: "How long does a Camry Hybrid battery last?",
+        a: "Toyota hybrid batteries have a strong reputation for long life when the car is serviced on schedule. A hybrid system health check gives you the best view of a specific car's battery."
+      },
+      {
+        q: "Is the Camry Hybrid good for city driving?",
+        a: "Yes. A hybrid is at its most efficient in stop-and-go traffic, where it can use electric power at low speeds and recover energy when slowing down."
+      }
+    ]
+  },
+  {
+    id: "buying-used-land-rover-mumbai-guide",
+    slug: "buying-used-land-rover-mumbai-guide",
+    title: "Buying a Used Land Rover in Mumbai: Discovery Sport, Evoque, Velar and More",
+    subtitle: "How to Pick the Right Pre-Owned Land Rover or Range Rover, What Badges Like P250 and D180 Mean, and the Checks That Matter Most",
+    excerpt: "Thinking of a pre-owned Land Rover or Range Rover? Here is how to choose between the Discovery Sport, Evoque, Velar and larger models, what badges like P250 and D180 mean, and what to check before you buy.",
+    category: "Brand Guide",
+    readTime: "7 min read",
+    publishedAt: "December 07, 2026",
+    updatedAt: "December 07, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1679506640590-f0152786dff0?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1679506640590-f0152786dff0?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Used Land Rover Mumbai", "Used Range Rover Mumbai", "Discovery Sport Used", "Range Rover Velar Used", "Land Rover Buying Guide"],
+    seo: {
+      metaTitle: "Buying a Used Land Rover in Mumbai: Models & What to Check",
+      metaDescription: "How to choose a pre-owned Land Rover or Range Rover in Mumbai: Discovery Sport, Evoque or Velar, what P250 and D180 mean, and what to check.",
+      keywords: "used land rover mumbai, used range rover mumbai, pre owned range rover mumbai, used discovery sport, used range rover evoque, used range rover velar, land rover buying guide india, second hand range rover",
+      canonical: "https://www.autopavilion.in/insights/buying-used-land-rover-mumbai-guide"
+    },
+    keyTakeaways: [
+      "Land Rovers combine luxury with genuine off-road ability, and they hold real presence on Mumbai's roads.",
+      "P means petrol and D means diesel, and the number is roughly the power output: a P250 is a petrol with about 250 PS.",
+      "A complete service history matters even more on a Land Rover than on most luxury cars, because repairs can be expensive.",
+      "Check the electronics, the air suspension on models that have it, and the underbody for off-road damage."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. Why Buy a Pre-Owned Land Rover?",
+        content: `Few cars combine luxury, presence and real off-road ability the way a Land Rover does. Range Rover models in particular are among the most desirable SUVs on Indian roads.
+
+Like most luxury SUVs, they also lose a large share of their value in their first few years, so a well-kept pre-owned Land Rover can cost far less than a new one. The key is buying carefully, because a Land Rover that has been looked after is a pleasure to own, while one that has been neglected can be very expensive.`
+      },
+      {
+        type: "table",
+        heading: "Which Land Rover Suits You?",
+        columns: ["Model", "Body Type", "Best For"],
+        rows: [
+          ["Range Rover Evoque", "Compact luxury SUV", "Stylish city driving and easy parking"],
+          ["Discovery Sport", "Compact SUV with 5+2 seats", "Families who want occasional extra seats for children"],
+          ["Range Rover Velar", "Mid-size luxury SUV", "Sleek design, a minimalist cabin and long-distance comfort"],
+          ["Range Rover Sport", "Large luxury SUV", "Performance, presence and comfort"],
+          ["Discovery", "Large 7-seat SUV", "Seven proper seats and serious off-road ability"],
+          ["Defender", "Off-road SUV", "Rugged style and the most capable off-road driving"]
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "2. How to Read Land Rover Badges",
+        content: `Land Rover badges are straightforward:
+
+1. P means petrol and D means diesel.
+2. The number is roughly the power output in PS. A P250 is a petrol with about 250 PS, and a D180 is a diesel with about 180 PS.
+3. Older cars use different names, such as Si4 for petrol and TD4 for diesel.
+4. Trim names such as S, SE and HSE describe the equipment, with HSE the most luxurious. R-Dynamic adds sportier styling.
+
+The engine line-up in India has changed over the years. From 2017, the Discovery Sport moved to Land Rover's 2.0-litre Ingenium engines. In 2020, diesel engines were dropped from the Velar and the Discovery, while the Evoque and Discovery Sport kept a diesel option. So always check the exact year and engine when comparing cars.`
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1646654184457-cd64cadcd3a3?q=80&w=1600&auto=format&fit=crop",
+        alt: "Grey Range Rover Evoque parked on the side of a road",
+        caption: "The Evoque is the most compact Range Rover and easy to live with in the city."
+      },
+      {
+        type: "paragraph",
+        heading: "3. What to Check on a Used Land Rover",
+        content: `Land Rovers have a mixed reputation for reliability, which makes a careful inspection especially important. These are the checks that matter most:`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "Complete Service History",
+            desc: "Check that services were done on time, ideally at an authorised Land Rover workshop, and ask for invoices for any major repairs."
+          },
+          {
+            title: "Diagnostic Scan",
+            desc: "A scan with Land Rover-compatible equipment shows stored fault codes across the car's many control units."
+          },
+          {
+            title: "Electronics and Touchscreens",
+            desc: "Test every screen, camera, sensor, seat, sunroof and switch. Electrical faults are among the most common issues on used luxury SUVs."
+          },
+          {
+            title: "Air Suspension",
+            desc: "On models fitted with it, such as many Velars, Range Rover Sports and Discoverys, check that the car sits level after standing and rises and lowers smoothly."
+          },
+          {
+            title: "Terrain Response and 4x4 System",
+            desc: "Check that the driving modes change without warnings, and look underneath for scrapes or damage from off-road use."
+          },
+          {
+            title: "Leaks",
+            desc: "Look under the car and around the engine for oil or coolant leaks."
+          },
+          {
+            title: "Diesel Emission Systems",
+            desc: "On diesel models, check for particulate filter or AdBlue warnings, and ask how the car was mostly driven."
+          },
+          {
+            title: "Warranty and Flood History",
+            desc: "Ask whether any extended warranty remains and whether it transfers, and look for damp carpets, a musty smell or rust under the seats."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "4. Which Land Rover for Mumbai?",
+        content: `For mostly city driving, the Evoque is the easiest to live with: compact, stylish and easy to park.
+
+The Discovery Sport is the practical family choice, with extra seats for children when you need them. The Velar offers more space and a sleek, upmarket cabin for longer drives to Pune, Lonavala or Alibaug.
+
+If you want the full Range Rover experience or need seven proper seats, the Range Rover Sport and Discovery are worth considering, with a larger budget for running costs.`
+      },
+      {
+        type: "callout",
+        title: "See Our Pre-Owned Land Rovers",
+        text: "Every Land Rover at Auto Pavilion is inspected to our 251-point standard, and we share the findings and service history before you buy. Browse our Inventory page or call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
+      }
+    ],
+    faqs: [
+      {
+        q: "Is a used Land Rover a good buy in India?",
+        a: "It can be, if the car has a complete service history and passes a thorough inspection and diagnostic scan. A well-kept pre-owned Land Rover offers luxury and capability at a much lower price than a new one."
+      },
+      {
+        q: "What do P250 and D180 mean on a Land Rover?",
+        a: "P means petrol and D means diesel. The number is roughly the power output in PS, so a P250 is a petrol with about 250 PS and a D180 is a diesel with about 180 PS."
+      },
+      {
+        q: "Which used Range Rover is best for Mumbai?",
+        a: "The Evoque is the easiest for city driving. The Velar suits buyers who want more space and comfort for longer drives."
+      },
+      {
+        q: "Does the Discovery Sport have seven seats?",
+        a: "Many Discovery Sports have a 5+2 layout. The third row is best suited to children or short trips."
+      },
+      {
+        q: "Are used Land Rovers expensive to maintain?",
+        a: "Servicing and repairs cost more than on many luxury cars, so a complete service history and a careful inspection are essential. Budget for tyres, brakes and regular servicing."
+      }
+    ]
+  },
+  {
+    id: "manufacturing-year-vs-registration-year-used-car",
+    slug: "manufacturing-year-vs-registration-year-used-car",
+    title: "Manufacturing Year vs Registration Year: What Really Decides a Used Car's Age?",
+    subtitle: "Why a Car Can Be Built in One Year and Registered in the Next, Which Date Matters for Price and Legal Age, and How to Check Both",
+    excerpt: "A used car listed as a 2024 model may have been built in 2023. Here is the difference between manufacturing year and registration year, which one matters for price and legal age, and how to check both.",
+    category: "Buyer Guide",
+    readTime: "5 min read",
+    publishedAt: "December 07, 2026",
+    updatedAt: "December 07, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1654267239639-0bb6836b8f0b?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1654267239639-0bb6836b8f0b?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Manufacturing Year vs Registration Year", "Used Car Age", "RC Details", "Used Car Buying Guide", "December Car Buying"],
+    seo: {
+      metaTitle: "Manufacturing Year vs Registration Year: Used Car Age",
+      metaDescription: "Manufacturing year or registration year: which decides a used car's age, price and legal life in India, and how to check both on the RC and car.",
+      keywords: "manufacturing year vs registration year, car manufacturing year check, used car registration year, how to check car manufacturing date india, december car purchase resale value, used car age india, rc manufacturing date",
+      canonical: "https://www.autopavilion.in/insights/manufacturing-year-vs-registration-year-used-car"
+    },
+    keyTakeaways: [
+      "A car's manufacturing date and its first registration date are often different, especially for cars built late in the year.",
+      "In India, used car prices and age-based rules generally follow the date of first registration.",
+      "The manufacturing date still matters, because parts such as tyres, batteries and rubber seals age from the day the car was built.",
+      "Both dates are printed on the RC, so always check them rather than relying on the year in a listing."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. Two Dates, One Car",
+        content: `Every car has two important dates. The manufacturing date is when it was built. The registration date is when it was first registered with the RTO, which usually happens when it is sold new.
+
+These dates are often months apart. A car built in November or December may sit at a dealer and only be sold and registered in January. That car could then be described as either a "2023 model" or a "2024 model", depending on who is selling it. This is why it pays to check both dates.`
+      },
+      {
+        type: "table",
+        heading: "Which Date Matters for What",
+        columns: ["What", "Which Date", "Why It Matters"],
+        rows: [
+          ["Used car price", "Mostly the registration year", "Buyers and valuers usually compare cars by their registration year"],
+          ["Legal age and registration validity", "The date of first registration", "A private car's registration is valid for 15 years from registration, then can be renewed"],
+          ["Real wear and ageing", "The manufacturing date", "Tyres, batteries and rubber seals age from the day the car was built"],
+          ["Features and updates", "The manufacturing date", "A facelift or new features may have arrived between build and registration"]
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "2. Why the Manufacturing Date Still Matters",
+        content: `Although the market mostly prices a used car by its registration year, the manufacturing date tells you how old the car really is.
+
+A car built in late 2023 and registered in early 2024 is not quite as new as a car built in 2024. In most cases the difference is small. But it is worth knowing, for three reasons:
+
+1. Ageing parts: tyres, the battery and rubber seals start ageing from the day the car is built, not from the day it is sold.
+2. Model updates: if a facelift or new features arrived in between, an earlier-built car may have the older version.
+3. Fair comparison: when you compare two similar listings, the build dates help you understand why one may be priced differently from the other.`
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1621808752171-531c30903889?q=80&w=1600&auto=format&fit=crop",
+        alt: "Rows of classic and modern sports cars in a large showroom",
+        caption: "When comparing similar cars, check both the build date and the registration date."
+      },
+      {
+        type: "paragraph",
+        heading: "3. How to Check Both Dates",
+        content: `Use more than one source, and make sure they agree:`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "The RC",
+            desc: "The registration certificate shows the month and year of manufacture and the date of registration."
+          },
+          {
+            title: "Vahan or mParivahan",
+            desc: "Look up the registration number on the government's Vahan service through the Parivahan website or the mParivahan app to confirm the registration details."
+          },
+          {
+            title: "Labels on the Car",
+            desc: "Many cars carry a manufacturer's label, often in the door frame or under the bonnet, that shows the build date or VIN details."
+          },
+          {
+            title: "Tyre Date Codes",
+            desc: "Each tyre has a four-digit code showing the week and year it was made. On a car with its original tyres, they help confirm the build date."
+          },
+          {
+            title: "The Listing",
+            desc: "If a listing only says a year, ask whether it is the manufacturing year or the registration year."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "4. Buying in December?",
+        content: `December is when this question matters most. Year-end discounts can be attractive, but a car registered in December is counted as a year older than an identical one registered a few weeks later in January. When you come to sell it, that can affect its value.
+
+For a pre-owned car, the same logic applies in reverse: a car registered in January of a year may have been built late the previous year. Neither is a problem on its own. What matters is that the price reflects the car's real age and condition, and that you know exactly what you are buying.`
+      },
+      {
+        type: "callout",
+        title: "Ask Us About Any Car",
+        text: "Ask our team for the manufacturing and registration dates of any car in our collection, along with its service history and inspection findings. Call +91 82 9191 9393 or visit our Santacruz West showroom."
+      }
+    ],
+    faqs: [
+      {
+        q: "What is the difference between manufacturing year and registration year?",
+        a: "The manufacturing year is when the car was built. The registration year is when it was first registered with the RTO, usually when it was sold new."
+      },
+      {
+        q: "Which matters more for a used car's price?",
+        a: "In India, used car prices generally follow the registration year, but the manufacturing date tells you the car's real age."
+      },
+      {
+        q: "Where can I find a car's manufacturing date?",
+        a: "The RC shows the month and year of manufacture. Many cars also carry a manufacturer's label, and the tyre date codes on original tyres can help confirm it."
+      },
+      {
+        q: "Is a car's age counted from manufacture or registration?",
+        a: "Age-based rules such as registration validity generally count from the date of first registration."
+      },
+      {
+        q: "Should I buy a car in December or January?",
+        a: "A car registered in December counts as a year older than one registered in January, which can affect resale value. Compare any year-end discount with that difference before deciding."
+      }
+    ]
   }
 ];
 
