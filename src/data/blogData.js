@@ -3337,6 +3337,427 @@ For a pre-owned car, the same logic applies in reverse: a car registered in Janu
         a: "A car registered in December counts as a year older than one registered in January, which can affect resale value. Compare any year-end discount with that difference before deciding."
       }
     ]
+  },
+  {
+    id: "buying-used-toyota-fortuner-guide",
+    slug: "buying-used-toyota-fortuner-guide",
+    title: "Buying a Used Toyota Fortuner: Petrol or Diesel, 4x2 or 4x4, and What to Check",
+    subtitle: "How to Choose the Right Pre-Owned Fortuner or Legender, What Changed Over the Years, and the Checks That Matter Before You Buy",
+    excerpt: "The Toyota Fortuner is one of India's most trusted large SUVs and holds its value well. Here is how to choose the right year, engine and drivetrain, and what to check on a pre-owned Fortuner.",
+    category: "Model Guide",
+    readTime: "7 min read",
+    publishedAt: "December 14, 2026",
+    updatedAt: "December 14, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1664783856972-ac9922d7b2d3?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1664783856972-ac9922d7b2d3?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Used Fortuner", "Toyota Fortuner Mumbai", "Fortuner Legender Used", "Fortuner 4x4", "Model Guide"],
+    seo: {
+      metaTitle: "Buying a Used Toyota Fortuner: Engine, 4x4 & What to Check",
+      metaDescription: "Should you buy a used Toyota Fortuner? Petrol or diesel, 4x2 or 4x4, Fortuner or Legender, what changed over the years, and what to check.",
+      keywords: "used fortuner, used toyota fortuner mumbai, second hand fortuner, used fortuner legender, fortuner 4x4 used, fortuner petrol vs diesel, toyota fortuner buying guide, pre owned fortuner",
+      canonical: "https://www.autopavilion.in/insights/buying-used-toyota-fortuner-guide"
+    },
+    keyTakeaways: [
+      "The Fortuner is tough, dependable and holds its value well, which makes it one of the safest large SUVs to buy pre-owned.",
+      "The current generation arrived in 2016, and a facelift in January 2021 brought a more powerful diesel and the Legender version.",
+      "4x4 is available only with the 2.8-litre diesel; the 2.7-litre petrol is 4x2 only.",
+      "Check the service history, suspension, underbody and, on 4x4 models, the four-wheel-drive system."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. Why the Fortuner Is Such a Popular Pre-Owned Buy",
+        content: `Few SUVs in India have the Fortuner's reputation. It is built tough, handles bad roads and long highway trips with ease, and carries real presence. Toyota's reputation for reliability means a well-kept Fortuner can run for many years with few surprises.
+
+It also holds its value unusually well. That means you pay a little more for a pre-owned Fortuner than for some rivals, but you also lose less when it is your turn to sell.`
+      },
+      {
+        type: "table",
+        heading: "The Fortuner in India at a Glance",
+        columns: ["Version", "Engines", "What to Know"],
+        rows: [
+          ["First generation (until 2016)", "Mainly diesel", "Older cars now; check condition and service history especially carefully"],
+          ["Second generation (2016 to 2020)", "2.7 petrol and 2.8 diesel", "A big step up in comfort, refinement and features"],
+          ["Facelift (January 2021 onwards)", "2.7 petrol and a more powerful 2.8 diesel", "Updated styling and equipment"],
+          ["Legender (January 2021 onwards)", "2.8 diesel automatic", "A sportier, more premium version with distinct styling"]
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "2. Petrol or Diesel, 4x2 or 4x4?",
+        content: `Most pre-owned Fortuners are diesels, and for good reason. The 2.8-litre diesel has strong pulling power, suits long highway drives and is the only engine offered with 4x4.
+
+The 2.7-litre petrol is smooth and quiet, and can suit owners who drive mostly in the city and cover fewer kilometres. It is only available with 4x2.
+
+As for 4x4, be honest about how you will use it. If you regularly drive to the hills, the coast or rough roads, 4x4 is worth having. If the Fortuner will spend most of its life in Mumbai and on the expressway, a 4x2 is lighter on the wallet and usually perfectly capable.
+
+Automatic or manual is the last choice. Many buyers in Mumbai prefer the automatic for stop-and-go traffic.`
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1661096478555-4d0ce10169b6?q=80&w=1600&auto=format&fit=crop",
+        alt: "Close-up of an SUV's LED headlight glowing at night",
+        caption: "Check that every light and electrical feature works during your inspection."
+      },
+      {
+        type: "paragraph",
+        heading: "3. What to Check on a Used Fortuner",
+        content: `A Fortuner that has been serviced on time is very dependable. These are the checks that matter most:`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "Complete Service History",
+            desc: "Check that services were done on time, ideally at an authorised Toyota workshop, and that none is overdue."
+          },
+          {
+            title: "Underbody and Chassis",
+            desc: "Have the car raised on a lift. Look for scrapes, dents, rust and damage from rough roads or off-road use."
+          },
+          {
+            title: "4x4 System",
+            desc: "On 4x4 models, check that the four-wheel-drive modes engage smoothly and that no warning lights appear."
+          },
+          {
+            title: "Suspension and Steering",
+            desc: "Drive over speed breakers and rough road, and listen for knocks. Check that the steering feels tight and the car drives straight."
+          },
+          {
+            title: "Diesel Engine Health",
+            desc: "On a cold start, look for heavy smoke and listen for rough running. On BS6 diesels, check for any particulate filter warnings."
+          },
+          {
+            title: "Third-Row Seats and Rear AC",
+            desc: "Fold and unfold the third-row seats and check that the rear AC cools the back rows properly."
+          },
+          {
+            title: "Flood History",
+            desc: "Essential in Mumbai. Look for damp carpets, a musty smell and rust under the seats."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "4. Fortuner or a Luxury SUV?",
+        content: `For the price of a pre-owned Fortuner, you could also consider an older luxury SUV from a European brand. Those cars offer a more luxurious cabin and a more refined ride.
+
+The Fortuner wins on toughness, simple and affordable servicing, resale value and peace of mind. If you want a large SUV that will handle anything and be easy to own, it is very hard to beat. Our guide to the best used 7-seater luxury SUVs compares it with the alternatives.`
+      },
+      {
+        type: "callout",
+        title: "Looking for a Fortuner?",
+        text: "Every car at Auto Pavilion is inspected to our 251-point standard, and we share the findings and service history before you buy. Browse our Inventory page for the Fortuners currently in stock, or call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
+      }
+    ],
+    faqs: [
+      {
+        q: "Is a used Toyota Fortuner a good buy?",
+        a: "Yes. The Fortuner is tough, dependable and holds its value well. Check the service history, underbody, suspension and, on 4x4 models, the four-wheel-drive system before you buy."
+      },
+      {
+        q: "Is the Fortuner petrol available with 4x4?",
+        a: "No. On the second-generation Fortuner, 4x4 is offered only with the 2.8-litre diesel. The 2.7-litre petrol is 4x2 only."
+      },
+      {
+        q: "What is the difference between the Fortuner and the Legender?",
+        a: "The Legender, launched in January 2021, is a sportier and more premium version of the Fortuner, with distinct styling and the 2.8-litre diesel automatic."
+      },
+      {
+        q: "Should I buy a 4x2 or a 4x4 Fortuner?",
+        a: "Choose 4x4 if you regularly drive in the hills, on the coast or on rough roads. For mostly city and highway driving, a 4x2 is usually enough."
+      },
+      {
+        q: "Does the Fortuner hold its resale value?",
+        a: "Yes. The Fortuner is known for holding its value well, which makes it a sensible buy both new and pre-owned."
+      }
+    ]
+  },
+  {
+    id: "buying-used-jaguar-india-guide",
+    slug: "buying-used-jaguar-india-guide",
+    title: "Buying a Used Jaguar in India: F-Pace, XF and XE After the Brand's Big Change",
+    subtitle: "Jaguar Has Discontinued Most of Its Models in India. Here Is What That Means for Pre-Owned Buyers, and How to Choose and Check One",
+    excerpt: "Jaguar has discontinued the XE, XF and F-Type in India as it prepares an all-electric future. Here is what that means for buying a pre-owned Jaguar, which model to choose, and what to check.",
+    category: "Brand Guide",
+    readTime: "7 min read",
+    publishedAt: "December 14, 2026",
+    updatedAt: "December 14, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1577984685487-26051acf7959?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1577984685487-26051acf7959?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Used Jaguar India", "Used Jaguar Mumbai", "Jaguar F-Pace Used", "Jaguar XF Used", "Jaguar Buying Guide"],
+    seo: {
+      metaTitle: "Buying a Used Jaguar in India: F-Pace, XF & What to Check",
+      metaDescription: "Jaguar has dropped most models in India. What that means for a pre-owned F-Pace, XF or XE, how to choose one, and what to check before you buy.",
+      keywords: "used jaguar india, used jaguar mumbai, used jaguar f pace, used jaguar xf, used jaguar xe, jaguar discontinued india, pre owned jaguar, jaguar buying guide india",
+      canonical: "https://www.autopavilion.in/insights/buying-used-jaguar-india-guide"
+    },
+    keyTakeaways: [
+      "Jaguar discontinued the XE and XF sedans and the F-Type sports car in India in 2024, and F-Pace production has also ended as the brand moves to electric cars.",
+      "That does not make a pre-owned Jaguar a bad buy, but it does make service history and after-sales support especially important.",
+      "Discontinued models often depreciate faster, which can make a well-kept used Jaguar very good value.",
+      "Before you buy, confirm parts and service support with an authorised Jaguar Land Rover workshop near you."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. What Has Happened to Jaguar?",
+        content: `Jaguar is in the middle of the biggest change in its history. As it prepares to relaunch as an all-electric brand, it has stopped building its petrol and diesel cars.
+
+In India, the XE and XF sedans and the F-Type sports car were discontinued in 2024, and the electric I-Pace was removed from Jaguar India's website the same year. The F-Pace SUV was left as the only model listed, and its production has since ended too.
+
+For buyers, this is important context. It does not mean these cars stop being serviced, but it does change how you should approach buying one.`
+      },
+      {
+        type: "paragraph",
+        heading: "2. Is a Used Jaguar Still a Good Buy?",
+        content: `It can be a very good one, for the right buyer.
+
+The advantage is price. Discontinued models often lose value faster, so a well-kept Jaguar can offer a lot of car for the money: striking design, a beautifully trimmed cabin and an engaging drive.
+
+The points to weigh are support and resale. Before you buy, confirm parts availability and service support with an authorised Jaguar Land Rover workshop near you. Many Jaguars share engines and components with Land Rover models, which can help. And expect resale value to keep falling faster than for more mainstream luxury brands, so a Jaguar suits buyers who plan to keep it for a while.`
+      },
+      {
+        type: "table",
+        heading: "Which Jaguar Suits You?",
+        columns: ["Model", "Body Type", "Best For"],
+        rows: [
+          ["XE", "Compact sports sedan", "Owners who enjoy driving and want something different from the usual German choices"],
+          ["XF", "Executive sedan", "Comfort, long drives and a more distinctive alternative to the 5 Series or E-Class"],
+          ["F-Pace", "Mid-size SUV", "Space, presence and an engaging drive for families"],
+          ["E-Pace", "Compact SUV", "City driving with Jaguar style"],
+          ["F-Type", "Two-seat sports car", "Weekend driving and a memorable engine note"]
+        ]
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1776636645921-418eb9120b56?q=80&w=1600&auto=format&fit=crop",
+        alt: "Close-up of the Jaguar emblem on a car's mesh grille",
+        caption: "Confirm service and parts support with an authorised workshop before buying a discontinued model."
+      },
+      {
+        type: "paragraph",
+        heading: "3. How to Read Jaguar Badges",
+        content: `Jaguar names have changed over the years:
+
+1. Older cars often show the engine size and fuel, such as 2.0d for a 2.0-litre diesel or 2.2 Diesel on earlier XFs.
+2. Newer cars use the same style as Land Rover: P for petrol and D for diesel, followed by roughly the power output in PS, such as P250 or D180.
+3. Trim names such as Pure, Prestige, Portfolio, S, SE, HSE and R-Dynamic describe the equipment and styling.
+
+Always check the exact year, engine and trim when you compare two listings.`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "Complete Service History",
+            desc: "More important on a Jaguar than almost any other car. Check that services were done on time at an authorised workshop."
+          },
+          {
+            title: "Parts and Service Support",
+            desc: "Ask an authorised Jaguar Land Rover workshop about parts availability and servicing for the specific model and year."
+          },
+          {
+            title: "Diagnostic Scan",
+            desc: "A scan with Jaguar-compatible equipment shows stored fault codes across the car's control units."
+          },
+          {
+            title: "Electronics and Infotainment",
+            desc: "Test the touchscreen, cameras, sensors, seats, sunroof and every switch."
+          },
+          {
+            title: "Diesel Emission Systems",
+            desc: "On diesel models, check for particulate filter or AdBlue warnings, and ask how the car was mostly driven."
+          },
+          {
+            title: "Leaks, Suspension and Tyres",
+            desc: "Look for oil or coolant leaks, listen for suspension knocks and check the tyres for even wear."
+          },
+          {
+            title: "Warranty and Flood History",
+            desc: "Ask whether any extended warranty remains and transfers, and look for damp carpets, a musty smell or rust under the seats."
+          }
+        ]
+      },
+      {
+        type: "callout",
+        title: "Considering a Pre-Owned Jaguar?",
+        text: "Every car at Auto Pavilion is inspected to our 251-point standard, and we share the findings and service history before you buy. Browse our Inventory page for the Jaguars currently in stock, or call +91 82 9191 9393 to discuss whether one suits you."
+      }
+    ],
+    faqs: [
+      {
+        q: "Has Jaguar stopped selling cars in India?",
+        a: "Jaguar discontinued the XE, XF and F-Type in India in 2024 and removed the I-Pace from its website. The F-Pace was left as the only listed model, and its production has since ended as Jaguar prepares an all-electric line-up."
+      },
+      {
+        q: "Is it safe to buy a discontinued Jaguar?",
+        a: "It can be, if the car has a complete service history and passes a thorough inspection. Confirm parts and service support with an authorised Jaguar Land Rover workshop before you buy."
+      },
+      {
+        q: "Will a used Jaguar lose value quickly?",
+        a: "Discontinued models often depreciate faster than mainstream luxury cars. That makes them good value to buy, but they suit owners who plan to keep the car for a while."
+      },
+      {
+        q: "Which used Jaguar is best for India?",
+        a: "The F-Pace is the most practical all-rounder. The XF suits buyers who want a comfortable executive sedan, and the XE suits owners who enjoy driving."
+      },
+      {
+        q: "What does 2.0d mean on a Jaguar?",
+        a: "It means a 2.0-litre diesel engine. Newer Jaguars use names like D180 for diesel and P250 for petrol instead."
+      }
+    ]
+  },
+  {
+    id: "buying-used-mini-cooper-guide",
+    slug: "buying-used-mini-cooper-guide",
+    title: "Buying a Used Mini Cooper: Cooper, Cooper S or JCW, and What to Check",
+    subtitle: "How to Choose the Right Pre-Owned Mini, Whether It Suits Mumbai Roads, and the Checks That Matter Before You Buy",
+    excerpt: "Fun to drive and full of character, a pre-owned Mini Cooper is a stylish way into premium motoring. Here is how to choose between the Cooper, Cooper S and JCW, and what to check before you buy.",
+    category: "Model Guide",
+    readTime: "6 min read",
+    publishedAt: "December 14, 2026",
+    updatedAt: "December 14, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1635261231256-91fa48bd877d?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1635261231256-91fa48bd877d?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Used Mini Cooper", "Mini Cooper Mumbai", "Mini Cooper S Used", "Mini JCW Used", "Model Guide"],
+    seo: {
+      metaTitle: "Buying a Used Mini Cooper: Cooper S, JCW & What to Check",
+      metaDescription: "Should you buy a used Mini Cooper? Cooper vs Cooper S vs JCW, 3-door or Countryman, whether it suits Mumbai roads, and what to check.",
+      keywords: "used mini cooper, used mini cooper mumbai, second hand mini cooper, used mini cooper s, used mini jcw, mini cooper countryman used, mini cooper buying guide india, pre owned mini cooper",
+      canonical: "https://www.autopavilion.in/insights/buying-used-mini-cooper-guide"
+    },
+    keyTakeaways: [
+      "A Mini is one of the most fun and characterful ways into premium motoring, with go-kart-like handling and distinctive design.",
+      "The Cooper is the everyday choice, the Cooper S adds more power, and the John Cooper Works (JCW) is the high-performance version.",
+      "Minis sit low and ride firmly, so check the underbody and suspension carefully on a car driven on Mumbai roads.",
+      "Many Minis use run-flat tyres, which cost more to replace, so check the tyre condition and type."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. Why Buy a Pre-Owned Mini?",
+        content: `Few cars put a smile on your face like a Mini. Its sharp handling, compact size and playful design make it a joy in the city and on a winding road. Mini is part of the BMW Group, and you can feel the quality in the way it drives and how it is built.
+
+Like most premium cars, a Mini loses a large share of its value in its first few years. That makes a well-kept pre-owned Mini an attractive way to own a premium car with real character.`
+      },
+      {
+        type: "table",
+        heading: "Which Mini Suits You?",
+        columns: ["Model", "What It Is", "Best For"],
+        rows: [
+          ["Cooper (3-door or 5-door)", "The classic Mini hatchback", "Stylish, fun everyday city driving"],
+          ["Cooper S", "A more powerful hatchback", "Owners who want stronger performance with everyday comfort"],
+          ["John Cooper Works (JCW)", "The high-performance Mini", "Enthusiasts who want the sportiest Mini"],
+          ["Convertible", "Open-top Mini", "Weekend drives and fair-weather fun"],
+          ["Countryman", "A larger, more practical Mini SUV", "Small families who want more space and a higher seating position"]
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "2. Does a Mini Suit Mumbai Roads?",
+        content: `A Mini's compact size is perfect for narrow lanes and tight parking spots. But there are two things to keep in mind.
+
+First, the ride is firm, especially on sportier versions with larger wheels. Over Mumbai's speed breakers and potholes, that can feel busy. Take a test drive on your usual roads before you decide.
+
+Second, Minis sit low. Approach speed breakers carefully, and expect a closer look at the underbody during inspection. If you want a Mini with more ground clearance and space, the Countryman is the more practical choice.`
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1564390162138-f6f1ffe41d92?q=80&w=1600&auto=format&fit=crop",
+        alt: "Grey Mini parked on a road beside green trees",
+        caption: "Sportier Minis ride firmly, so test drive one on the roads you use every day."
+      },
+      {
+        type: "paragraph",
+        heading: "3. What to Check on a Used Mini",
+        content: `A Mini that has been serviced on time and driven with care is a pleasure to own. These are the checks that matter most:`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "Complete Service History",
+            desc: "Check that services were done on time, ideally at an authorised Mini workshop, and that none is overdue."
+          },
+          {
+            title: "Underbody and Front Bumper",
+            desc: "Look under the front of the car for scrapes from speed breakers and damage to the bumper and splash guards."
+          },
+          {
+            title: "Tyres",
+            desc: "Many Minis use run-flat tyres, which cost more to replace. Check the type, tread depth, sidewalls and manufacture date."
+          },
+          {
+            title: "Suspension",
+            desc: "Listen for knocks over speed breakers and rough road. A firm ride is normal; clunks and rattles are not."
+          },
+          {
+            title: "Automatic Gearbox",
+            desc: "Check that it shifts smoothly in slow traffic and when accelerating, with no jerks or hesitation."
+          },
+          {
+            title: "Diagnostic Scan",
+            desc: "A scan shows stored fault codes that do not always appear as dashboard warnings."
+          },
+          {
+            title: "Driving Style and Flood History",
+            desc: "On a Cooper S or JCW, look for signs of hard driving, such as worn tyres and brakes. And as with any car in Mumbai, check for damp carpets and rust under the seats."
+          }
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "4. Cooper, Cooper S or JCW?",
+        content: `For everyday city driving, the Cooper has plenty of performance and is the easiest to live with.
+
+The Cooper S adds noticeably more power, which makes highway driving and overtaking more enjoyable, while still being comfortable enough for daily use.
+
+The JCW is for enthusiasts. It is the fastest and sportiest Mini, but also the firmest, and it is worth checking a JCW especially carefully for signs of hard driving.`
+      },
+      {
+        type: "callout",
+        title: "Looking for a Mini?",
+        text: "Every car at Auto Pavilion is inspected to our 251-point standard, and we share the findings and service history before you buy. Browse our Inventory page for the Minis currently in stock, or call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
+      }
+    ],
+    faqs: [
+      {
+        q: "Is a used Mini Cooper a good buy?",
+        a: "Yes, if it has a complete service history and a clean inspection. A pre-owned Mini offers premium quality and great character at a lower price than a new one."
+      },
+      {
+        q: "What is the difference between the Mini Cooper and Cooper S?",
+        a: "The Cooper S has a more powerful engine than the Cooper, which gives it stronger performance. The John Cooper Works (JCW) is more powerful still."
+      },
+      {
+        q: "Is a Mini Cooper good for Mumbai roads?",
+        a: "Its compact size is ideal for city traffic and parking, but it rides firmly and sits low. Take speed breakers carefully, or consider the Countryman for more ground clearance."
+      },
+      {
+        q: "Do Mini Coopers have run-flat tyres?",
+        a: "Many do. Check the tyres on the car you are buying, as run-flat tyres cost more to replace."
+      },
+      {
+        q: "Is Mini owned by BMW?",
+        a: "Yes. Mini is part of the BMW Group."
+      }
+    ]
   }
 ];
 
