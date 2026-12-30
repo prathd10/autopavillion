@@ -4184,6 +4184,411 @@ If you have to park outside, a good-quality, breathable car cover helps in the d
         a: "A breathable cover helps in the dry months. In the monsoon, avoid covers that trap moisture against the car."
       }
     ]
+  },
+  {
+    id: "buying-used-porsche-cayenne-guide",
+    slug: "buying-used-porsche-cayenne-guide",
+    title: "Buying a Used Porsche Cayenne: Which Generation, Engine and Options to Look For",
+    subtitle: "How to Choose the Right Pre-Owned Cayenne, Why the Options List Matters So Much, and the Checks to Make Before You Buy",
+    excerpt: "A pre-owned Porsche Cayenne offers sports-car engineering in a family SUV for far less than a new one. Here is how to choose the right generation, engine and options, and what to check before you buy.",
+    category: "Model Guide",
+    readTime: "7 min read",
+    publishedAt: "December 30, 2026",
+    updatedAt: "December 30, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1678868304042-a1c839bc1d44?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1678868304042-a1c839bc1d44?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Used Porsche Cayenne", "Pre-Owned Porsche Mumbai", "Porsche Cayenne India", "Luxury Performance SUV", "Model Guide"],
+    seo: {
+      metaTitle: "Buying a Used Porsche Cayenne: Generation, Engine & Checks",
+      metaDescription: "Should you buy a used Porsche Cayenne? Which generation and engine to choose, why the options list matters, and what to check before you buy.",
+      keywords: "used porsche cayenne, used porsche cayenne mumbai, pre owned porsche cayenne, second hand porsche cayenne india, porsche cayenne buying guide, porsche cayenne coupe used, used porsche india",
+      canonical: "https://www.autopavilion.in/insights/buying-used-porsche-cayenne-guide"
+    },
+    keyTakeaways: [
+      "The third-generation Cayenne arrived in India in 2018, and Porsche stopped offering diesel engines at the same time.",
+      "A 2023 facelift brought an updated cabin and design; in India it was sold with the V6 petrol in Cayenne and Cayenne Coupe body styles.",
+      "Two Cayennes of the same year can differ enormously in equipment, so the options list matters as much as the mileage.",
+      "Check the service history, air suspension if fitted, brakes and tyres, which are all expensive on a performance SUV."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. Why a Pre-Owned Cayenne Makes Sense",
+        content: `The Cayenne is the car that proved a Porsche could be a practical family SUV without losing what makes a Porsche special. It is fast, beautifully engineered and genuinely enjoyable to drive, yet comfortable enough for daily use and long trips.
+
+A new Cayenne is a major investment, and like most luxury cars it loses a large share of its value in its first few years. A well-kept pre-owned example offers the same experience for far less.`
+      },
+      {
+        type: "table",
+        heading: "The Cayenne in India at a Glance",
+        columns: ["Generation", "Engines", "What to Know"],
+        rows: [
+          ["Second generation (until 2017)", "Petrol and diesel", "The last Cayenne offered with a diesel engine in India; older cars now"],
+          ["Third generation (2018 to 2023)", "V6 and V8 petrol, plus E-Hybrid", "A big step up in technology, cabin and driving dynamics; Coupe body style added"],
+          ["Third generation facelift (2023 onwards)", "V6 petrol in India", "Updated design and a more modern, screen-based cabin"]
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "2. Choosing the Engine and Body Style",
+        content: `Most pre-owned Cayennes in India use the V6 petrol, which offers plenty of performance for everyday use. Higher versions such as the Cayenne S, GTS and Turbo add more power and a sportier feel, with higher running costs to match.
+
+The E-Hybrid combines a petrol engine with an electric motor. It is rarer in India, so check the condition of its hybrid system and battery carefully if you find one.
+
+The Cayenne Coupe has a sloping roofline and a sportier look, at the cost of a little rear headroom and boot space. Choose the standard Cayenne if practicality matters most.`
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1775582524156-fda283d979e0?q=80&w=1600&auto=format&fit=crop",
+        alt: "Close-up of the Porsche lettering and Cayenne badge on the rear of the SUV",
+        caption: "Ask for the car's original equipment list to see exactly which options it has."
+      },
+      {
+        type: "paragraph",
+        heading: "3. Why the Options List Matters",
+        content: `Porsche lets buyers choose from a long list of options, and many features that are standard on other luxury cars are optional on a Porsche. Air suspension, sports exhaust, larger wheels, upgraded seats, premium sound and driver-assistance features all vary from car to car.
+
+That means two Cayennes of the same year and engine can feel quite different, and the better-equipped one may be worth paying more for. Ask for the car's original equipment list, and compare it carefully with any other car you are considering.`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "Complete Service History",
+            desc: "Check that services were done on time, ideally at an authorised Porsche Centre, and that none is overdue."
+          },
+          {
+            title: "Equipment List",
+            desc: "Confirm the options fitted to the car, so you know exactly what you are paying for."
+          },
+          {
+            title: "Diagnostic Scan",
+            desc: "A scan with Porsche-compatible equipment shows stored fault codes across the car's control units."
+          },
+          {
+            title: "Air Suspension",
+            desc: "On cars fitted with it, check that the car sits level after standing and that every ride-height setting works."
+          },
+          {
+            title: "Brakes and Tyres",
+            desc: "Performance brakes and large tyres are expensive. Check how much life is left in both."
+          },
+          {
+            title: "Gearbox and Drive",
+            desc: "Check that the automatic gearbox shifts smoothly and that the all-wheel-drive system works without warnings."
+          },
+          {
+            title: "Underbody and Wheels",
+            desc: "Low-profile tyres and large wheels are easily damaged on bad roads. Check the wheels for kerb and pothole damage, and look underneath for scrapes."
+          },
+          {
+            title: "Warranty and Flood History",
+            desc: "Ask whether any Porsche warranty remains and whether it transfers, and check for damp carpets or rust under the seats."
+          }
+        ]
+      },
+      {
+        type: "callout",
+        title: "Considering a Cayenne?",
+        text: "Every car at Auto Pavilion is inspected to our 251-point standard, and we share the findings, service history and equipment details before you buy. Browse our Inventory page or call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
+      }
+    ],
+    faqs: [
+      {
+        q: "Is a used Porsche Cayenne a good buy?",
+        a: "Yes, if it has a complete service history and passes a thorough inspection. A pre-owned Cayenne offers Porsche engineering and performance at a much lower price than a new one."
+      },
+      {
+        q: "Is the Porsche Cayenne available in diesel in India?",
+        a: "Not on newer models. Porsche stopped offering diesel engines with the third-generation Cayenne in 2018, so a diesel Cayenne will be an older second-generation car."
+      },
+      {
+        q: "What is the difference between the Cayenne and the Cayenne Coupe?",
+        a: "The Coupe has a sloping, sportier roofline. The standard Cayenne offers a little more rear headroom and boot space."
+      },
+      {
+        q: "Why do used Cayenne prices vary so much?",
+        a: "Apart from age and condition, the options fitted to each car vary widely, and better-equipped cars are worth more."
+      },
+      {
+        q: "Are used Porsches expensive to maintain?",
+        a: "Servicing, brakes and tyres cost more than for most luxury cars. A complete service history and a realistic budget are essential."
+      }
+    ]
+  },
+  {
+    id: "innova-crysta-vs-hycross-used",
+    slug: "innova-crysta-vs-hycross-used",
+    title: "Used Innova Crysta vs Innova Hycross: Which Should You Buy?",
+    subtitle: "Diesel Toughness or Hybrid Efficiency? How the Two Innovas Differ, Which Suits Your Family, and What to Check on Each",
+    excerpt: "The Innova Crysta and Innova Hycross are two very different cars under one famous name. Here is how they differ, which one suits your needs, and what to check before you buy either pre-owned.",
+    category: "Buyer Guide",
+    readTime: "7 min read",
+    publishedAt: "December 30, 2026",
+    updatedAt: "December 30, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1748215210939-ad8b6c8c086d?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1748215210939-ad8b6c8c086d?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Innova Crysta vs Hycross", "Used Innova Crysta", "Used Innova Hycross", "Toyota MPV Mumbai", "Buyer Guide"],
+    seo: {
+      metaTitle: "Used Innova Crysta vs Innova Hycross: Which Should You Buy?",
+      metaDescription: "Innova Crysta or Innova Hycross? How diesel and hybrid, ladder frame and monocoque compare, which suits your family, and what to check on each.",
+      keywords: "innova crysta vs hycross, used innova crysta, used innova hycross, innova hycross hybrid used, innova crysta diesel used mumbai, toyota innova buying guide, best used mpv india",
+      canonical: "https://www.autopavilion.in/insights/innova-crysta-vs-hycross-used"
+    },
+    keyTakeaways: [
+      "The Crysta is a rugged, rear-wheel-drive MPV built on a ladder frame, best known for its strong diesel engine.",
+      "The Hycross, launched in November 2022, is a completely different car: a front-wheel-drive monocoque with petrol and petrol-hybrid engines and automatic gearboxes only.",
+      "The Hycross hybrid is quieter and far more efficient in city traffic; the Crysta diesel suits heavy loads, long highway trips and rough roads.",
+      "Check the service history on both, and ask for a hybrid system health check on a Hycross hybrid."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. One Name, Two Very Different Cars",
+        content: `For years, the Toyota Innova has been India's favourite family MPV: spacious, comfortable and famously reliable. Today there are two of them on the pre-owned market, and they are very different underneath.
+
+The Innova Crysta continues the traditional Innova recipe, with a tough ladder-frame body, rear-wheel drive and, most popularly, a diesel engine. The Innova Hycross, launched in November 2022, is a completely new design built more like a modern SUV, with front-wheel drive and a choice of petrol or petrol-hybrid power.`
+      },
+      {
+        type: "table",
+        heading: "Crysta vs Hycross at a Glance",
+        columns: ["", "Innova Crysta", "Innova Hycross"],
+        rows: [
+          ["Construction", "Ladder frame", "Monocoque, like most modern SUVs"],
+          ["Driven wheels", "Rear-wheel drive", "Front-wheel drive"],
+          ["Engines", "Diesel, and petrol on earlier cars", "Petrol and petrol-hybrid"],
+          ["Gearbox", "Manual or automatic, depending on version", "Automatic only"],
+          ["Best for", "Long highway trips, heavy loads and rough roads", "City driving, low running costs and a quieter cabin"],
+          ["Feel", "Rugged and solid", "Smoother, quieter and more car-like"]
+        ]
+      },
+      {
+        type: "paragraph",
+        heading: "2. Which One Suits You?",
+        content: `Choose the Crysta if you regularly travel long distances with a full car, drive on rough roads, or want the proven toughness of a ladder-frame diesel. It is a favourite for family road trips and for chauffeur-driven use.
+
+Choose the Hycross if most of your driving is in the city. The hybrid in particular is quiet, smooth and very economical in stop-and-go Mumbai traffic, and its more car-like construction makes it more comfortable over everyday roads. Its top versions also offer more modern features and a more premium cabin.
+
+Both seat seven or eight, depending on the version, so check whether you want middle-row captain chairs or a bench.`
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1753805122914-6366c65a4877?q=80&w=1600&auto=format&fit=crop",
+        alt: "A first-generation Toyota Innova driving in traffic on Marine Drive, Mumbai",
+        caption: "The Innova has been a familiar sight on Mumbai's roads for years, thanks to its space and reliability."
+      },
+      {
+        type: "paragraph",
+        heading: "3. What to Check on Each",
+        content: `Both Innovas are known for reliability, but a careful check is still essential. These are the points that matter most:`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "Complete Service History (Both)",
+            desc: "Check that services were done on time, ideally at an authorised Toyota workshop."
+          },
+          {
+            title: "Commercial Use (Both)",
+            desc: "Innovas are popular as taxis and fleet cars. Check the RC for the registration type, and look for signs of very heavy use."
+          },
+          {
+            title: "Diesel Engine Health (Crysta)",
+            desc: "On a cold start, look for heavy smoke and listen for rough running. Check for any particulate filter warnings on BS6 diesels."
+          },
+          {
+            title: "Suspension and Underbody (Crysta)",
+            desc: "Listen for knocks over speed breakers and look underneath for damage from rough roads."
+          },
+          {
+            title: "Hybrid System Health (Hycross Hybrid)",
+            desc: "Ask a Toyota workshop for a hybrid system health check, and confirm how much of the hybrid battery warranty remains."
+          },
+          {
+            title: "Seats and Rear AC (Both)",
+            desc: "Test every seat adjustment, the third-row seats and the rear AC, which matter in a family car."
+          },
+          {
+            title: "Flood History (Both)",
+            desc: "Essential in Mumbai. Look for damp carpets, a musty smell and rust under the seats."
+          }
+        ]
+      },
+      {
+        type: "callout",
+        title: "Looking for an Innova?",
+        text: "Every car at Auto Pavilion is inspected to our 251-point standard, and we share the findings and service history before you buy. Browse our Inventory page for the Innovas currently in stock, or call +91 82 9191 9393 to book a test drive at our Santacruz West showroom."
+      }
+    ],
+    faqs: [
+      {
+        q: "What is the difference between the Innova Crysta and the Innova Hycross?",
+        a: "The Crysta is a ladder-frame, rear-wheel-drive MPV best known for its diesel engine. The Hycross is a monocoque, front-wheel-drive MPV with petrol and petrol-hybrid engines and automatic gearboxes only."
+      },
+      {
+        q: "Is the Innova Hycross available in diesel?",
+        a: "No. The Hycross is offered with petrol and petrol-hybrid engines. If you want a diesel Innova, the Crysta is the one to choose."
+      },
+      {
+        q: "Which is better for city driving, Crysta or Hycross?",
+        a: "The Hycross, especially the hybrid, is quieter, smoother and more economical in city traffic."
+      },
+      {
+        q: "Which Innova is better for long trips?",
+        a: "Both are comfortable on long trips. The Crysta diesel suits heavy loads and rough roads, while the Hycross hybrid offers lower running costs."
+      },
+      {
+        q: "Should I avoid an Innova that was used as a taxi?",
+        a: "Not necessarily, but check the RC for the registration type and inspect it carefully for signs of very heavy use, and expect the price to reflect it."
+      }
+    ]
+  },
+  {
+    id: "buying-used-electric-car-india",
+    slug: "buying-used-electric-car-india",
+    title: "Buying a Used Electric Car in India: Battery Health, Warranty and Charging",
+    subtitle: "How to Check a Pre-Owned EV's Battery, Understand What Warranty You Actually Get as a Second Owner, and Plan Your Charging in Mumbai",
+    excerpt: "A pre-owned electric car can be excellent value, but the battery changes what you need to check. Here is how to assess battery health, understand second-owner warranties, and plan charging.",
+    category: "Buyer Guide",
+    readTime: "7 min read",
+    publishedAt: "December 30, 2026",
+    updatedAt: "December 30, 2026",
+    author: {
+      name: "Auto Pavilion Editorial Desk",
+      role: "Luxury Automotive Advisory"
+    },
+    coverImage: "https://images.unsplash.com/photo-1593941707874-ef25b8b4a92b?q=80&w=1600&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1593941707874-ef25b8b4a92b?q=80&w=1600&auto=format&fit=crop",
+    featured: false,
+    tags: ["Used Electric Car India", "Used EV Battery Health", "EV Battery Warranty", "Used Nexon EV", "Buyer Guide"],
+    seo: {
+      metaTitle: "Buying a Used Electric Car in India: Battery & Warranty",
+      metaDescription: "Buying a used EV in India? How to check battery health, what battery warranty a second owner gets, charging at home in Mumbai, and what to inspect.",
+      keywords: "used electric car india, used ev battery health, second hand electric car mumbai, used nexon ev, ev battery warranty second owner, used ev buying guide india, electric car battery check",
+      canonical: "https://www.autopavilion.in/insights/buying-used-electric-car-india"
+    },
+    keyTakeaways: [
+      "The battery is the most valuable part of an electric car, so its health matters more than almost anything else.",
+      "Battery warranties usually run from the car's first registration date, and second owners may get different terms from the first owner.",
+      "For example, Tata's lifetime battery warranty on newer EVs applies to the first owner; a second owner gets 8 years or 1.6 lakh km from first registration, and must notify Tata of the ownership transfer.",
+      "Before you buy, plan where you will charge, especially if you live in a Mumbai apartment building."
+    ],
+    contentSections: [
+      {
+        type: "paragraph",
+        heading: "1. Why a Used EV Can Be a Smart Buy",
+        content: `Electric cars are quiet, smooth and very cheap to run, especially in stop-and-go city traffic. They also have far fewer moving parts than petrol or diesel cars: no engine oil, no gearbox servicing and no exhaust system.
+
+Many EVs also lose value quickly in their first years, which can make a pre-owned EV very good value. The key difference from buying a petrol or diesel car is the battery. It is the most expensive part of the car, so understanding its health and warranty is essential.`
+      },
+      {
+        type: "paragraph",
+        heading: "2. Understanding the Battery Warranty",
+        content: `Most electric cars in India come with a separate, longer warranty on the high-voltage battery. Before you buy, find out exactly what applies to you as the next owner.
+
+1. The warranty usually runs from the date of first registration, not from when you buy the car. Check the RC to see how much time is left.
+2. Terms for second owners can differ. For example, Tata offers a lifetime battery warranty on some newer EVs, but it applies to the first owner. A second owner gets 8 years or 1.6 lakh km from the original registration date instead.
+3. Some brands require the new owner to notify them of the transfer. Tata, for example, requires second and later owners to inform it of the ownership change, or the battery warranty may not apply.
+4. Battery warranties are often linked to a minimum level of battery health, and to servicing at authorised workshops. Ask the brand's dealer exactly what is covered for the specific car.`
+      },
+      {
+        type: "table",
+        heading: "What to Check Before Buying a Used EV",
+        columns: ["Check", "Why It Matters", "How to Check"],
+        rows: [
+          ["Battery health", "Shows how much capacity the battery has lost", "Ask the brand's authorised workshop for a battery health report"],
+          ["Battery warranty", "Protects you against expensive battery problems", "Check the first registration date and confirm the terms with the dealer"],
+          ["Real-world range", "Confirms the car suits your daily driving", "Charge fully and note the range shown, then compare with what you need"],
+          ["Charging equipment", "Home chargers may not always come with the car", "Ask whether the charger and cables are included"],
+          ["Service history", "EVs still need scheduled checks and software updates", "Ask for the service records"],
+          ["Flood history", "Water and high-voltage systems do not mix", "Inspect for damp, rust and any battery or electrical warnings"]
+        ]
+      },
+      {
+        type: "image",
+        url: "https://images.unsplash.com/photo-1738101001581-1f28116278f8?q=80&w=1600&auto=format&fit=crop",
+        alt: "An electric car plugged in to a public charging station with a blue cable",
+        caption: "Public charging helps, but most owners rely on charging at home or at work."
+      },
+      {
+        type: "paragraph",
+        heading: "3. Planning Charging in Mumbai",
+        content: `Charging is the practical question that matters most in Mumbai, where many people live in apartment buildings.
+
+1. Home charging is the most convenient and usually the cheapest. If you have a dedicated parking spot, find out what your building and society require before installing a charger.
+2. Workplace charging can work well if your office offers it.
+3. Public chargers are growing in number and are useful for longer trips, but relying on them alone for daily use can be inconvenient.
+
+Before you buy, be sure you have a realistic way to charge the car regularly. If you do, an EV can be one of the easiest cars to live with in the city.`
+      },
+      {
+        type: "checklist",
+        items: [
+          {
+            title: "Battery Health Report",
+            desc: "Ask an authorised workshop for the battery's health. It is the single most important check on a used EV."
+          },
+          {
+            title: "Battery Warranty Terms",
+            desc: "Confirm the first registration date, what warranty you will get as the next owner, and whether the transfer must be notified to the brand."
+          },
+          {
+            title: "Range Test",
+            desc: "Check the range shown on a full charge and make sure it comfortably covers your daily driving."
+          },
+          {
+            title: "Charging Port and Cables",
+            desc: "Check the charging port for damage and confirm which cables and chargers come with the car."
+          },
+          {
+            title: "Warning Messages",
+            desc: "Check the dashboard for any battery, charging or electrical warnings."
+          },
+          {
+            title: "Tyres and Brakes",
+            desc: "EVs are heavy and deliver power instantly, which can wear tyres faster. Brakes often wear more slowly because of regenerative braking."
+          }
+        ]
+      },
+      {
+        type: "callout",
+        title: "Considering an Electric Car?",
+        text: "Every car at Auto Pavilion is inspected to our 251-point standard, and we share the findings and service history before you buy. Browse our Inventory page for the electric cars currently in stock, or call +91 82 9191 9393 to discuss whether an EV suits your driving."
+      }
+    ],
+    faqs: [
+      {
+        q: "Is it safe to buy a used electric car in India?",
+        a: "Yes, if you check the battery health, confirm the battery warranty that applies to you, and inspect the car carefully. Make sure you also have a practical way to charge it."
+      },
+      {
+        q: "Does the battery warranty transfer to the second owner?",
+        a: "It depends on the brand. Warranties usually run from the first registration date, and second-owner terms can differ. For example, a second owner of a Tata EV gets 8 years or 1.6 lakh km from first registration and must notify Tata of the transfer."
+      },
+      {
+        q: "How do I check the battery health of a used EV?",
+        a: "Ask the brand's authorised workshop for a battery health report, and check the range shown on a full charge."
+      },
+      {
+        q: "Can I charge an electric car in a Mumbai apartment building?",
+        a: "Often, yes, if you have a dedicated parking spot. Check what your building and housing society require before installing a home charger."
+      },
+      {
+        q: "Are used electric cars cheaper to run?",
+        a: "Yes. Charging usually costs far less than fuel, and EVs need less routine maintenance than petrol or diesel cars."
+      }
+    ]
   }
 ];
 
